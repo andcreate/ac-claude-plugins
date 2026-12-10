@@ -25,7 +25,7 @@
         "url": "https://github.com/WordPress/agent-skills.git",
         "path": "skills",
         "ref": "trunk",
-        "sha": "7374e6f1c913b3b02b25465d266d9c0e0a04fc96"
+        "sha": "2410a9f553542c213f1605db8e02e70acae8e43a"
       },
       "strict": false,
       "skills": [
