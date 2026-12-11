@@ -61,7 +61,7 @@
         "url": "https://github.com/docker/skills.git",
         "path": "skills",
         "ref": "main",
-        "sha": "caeee2024f7527d890a29dd1732b62a112f56d0e"
+        "sha": "8dda0341f9789928a2bc94d76b5fa822500ad830"
       },
       "strict": false,
       "skills": [
