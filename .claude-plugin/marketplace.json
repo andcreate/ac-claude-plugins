@@ -9,7 +9,7 @@
     {
       "name": "frontend",
       "source": "./plugins/frontend",
-      "description": "【バンドル】Web フロントエンド用のスキル一式（UI/UX デザイン、テイスト、デザインの講評と磨き込み、モーション、Web 品質）",
+      "description": "【バンドル】Web フロントエンド用のスキル一式（UI/UX デザイン、テイスト、デザインの講評と磨き込み、モーション、UI リサーチ、Web 品質）",
       "category": "bundle"
     },
     {
@@ -143,12 +143,14 @@
       "source": {
         "source": "git-subdir",
         "url": "https://github.com/emilkowalski/skills.git",
-        "path": "skills/emil-design-eng",
+        "path": "skills",
         "ref": "main",
         "sha": "82d613b20ae1ef6e8c1951232d8f8edabf784f95"
       },
-      "description": "Emil Kowalski の UI の磨き込み・コンポーネント設計・アニメーション判断の考え方をまとめたスキル",
-      "homepage": "https://github.com/emilkowalski/skills/tree/main/skills/emil-design-eng",
+      "strict": false,
+      "skills": ["./emil-design-eng", "./ui-research"],
+      "description": "Emil Kowalski のスキルのうち 2 つ。emil-design-eng は UI の磨き込み・コンポーネント設計・アニメーション判断の考え方、ui-research は UI を作る前に競合や OSS の実装をブラウザで調べ、値つきの推奨を 1 つにまとめる",
+      "homepage": "https://github.com/emilkowalski/skills",
       "license": "MIT",
       "category": "motion"
     },
