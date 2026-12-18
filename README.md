@@ -57,12 +57,12 @@ Web フロントエンド開発用。
 | プラグイン | 上流 | 入るスキル | ライセンス |
 | :-- | :-- | :-- | :-- |
 | `ui-ux-pro-max` | [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | ui-ux-pro-max, design, design-system, ui-styling, brand, banner-design, slides | MIT |
-| `taste-skill` | [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) | design-taste-frontend（v2） | MIT |
+| `taste-skill` | [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) | design-taste-frontend（v2.6） | MIT |
 | `impeccable` | [pbakaus/impeccable](https://github.com/pbakaus/impeccable) | impeccable | Apache-2.0 |
 | `emil-design-eng` | [emilkowalski/skills](https://github.com/emilkowalski/skills/tree/main/skills/emil-design-eng) | emil-design-eng | MIT |
 | `web-quality-skills` | [addyosmani/web-quality-skills](https://github.com/addyosmani/web-quality-skills) | accessibility, best-practices, core-web-vitals, performance, seo, web-quality-audit | MIT |
 
-impeccable は新しいデザインを始めるときに impeccable.style のカタログからデザインの方向性を取得し、どれが表示されどれを選んだかを匿名で記録します。記録を止めるには、`~/.claude/settings.json`（プロジェクトで共有するなら `.claude/settings.json`）の `env` に `DO_NOT_TRACK` を設定します。カタログの取得は止まりません。`DO_NOT_TRACK` は Claude Code 自身のテレメトリも止めます。
+impeccable は新しいデザインを始めるときに impeccable.style のカタログからデザインの方向性を取得します。最初の 1 回は、どれが表示されどれを選んだかを匿名で記録してよいかを尋ね、許可したときだけ記録を送信します。質問と記録を止めるには、`~/.claude/settings.json`（プロジェクトで共有するなら `.claude/settings.json`）の `env` に `DO_NOT_TRACK` を設定します。カタログの取得は止まりません。`DO_NOT_TRACK` は Claude Code 自身のテレメトリも止めます。
 
 ```json
 {

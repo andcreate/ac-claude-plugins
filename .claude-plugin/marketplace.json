@@ -25,7 +25,7 @@
         "url": "https://github.com/WordPress/agent-skills.git",
         "path": "skills",
         "ref": "trunk",
-        "sha": "7374e6f1c913b3b02b25465d266d9c0e0a04fc96"
+        "sha": "e6d9f2b65f9d18c991c697423268418bf73cd498"
       },
       "strict": false,
       "skills": [
@@ -61,7 +61,7 @@
         "url": "https://github.com/docker/skills.git",
         "path": "skills",
         "ref": "main",
-        "sha": "caeee2024f7527d890a29dd1732b62a112f56d0e"
+        "sha": "8dda0341f9789928a2bc94d76b5fa822500ad830"
       },
       "strict": false,
       "skills": [
@@ -81,7 +81,7 @@
         "source": "url",
         "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill.git",
         "ref": "main",
-        "sha": "2de1134dc4d1cfe112934611ae5803ae17a1bd7e"
+        "sha": "b8120d26abb98dd435d8fdc47f780e44475b357b"
       },
       "description": "UI/UX デザインの知識ベース（スタイル・配色・フォント・チャート・スタック別ガイドライン）。ui-ux-pro-max / design / design-system / ui-styling / brand / banner-design / slides の 7 スキル",
       "homepage": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
@@ -95,13 +95,13 @@
         "url": "https://github.com/Leonxlnx/taste-skill.git",
         "path": "skills",
         "ref": "main",
-        "sha": "f6b76575f949707b4e3c37cd86cb44b0b98643e8"
+        "sha": "bada7b70eb0c0f0d59ebfeac5c3022d54646b0eb"
       },
       "strict": false,
       "skills": [
         "./taste-skill"
       ],
-      "description": "taste-skill 2.5.1（design-taste-frontend）。会社や店の Web サイトを作り、実ブラウザで検査する。写真は Wikimedia Commons と picsum.photos、アイコンは jsDelivr、地図は OpenStreetMap の Overpass から取得する。スキルを呼ぶと Stop hook が入り、検査が通るまで応答の終了を止めることがある（回数に上限あり）。スクリプトの実行に Node 22 以上と Chrome / Edge / Chromium が必要",
+      "description": "taste-skill 2.6.0（design-taste-frontend）。Web サイト・ランディングページ・ダッシュボードを設計・制作・講評し、実ブラウザで検査する。写真は Wikimedia Commons と picsum.photos、アイコンは jsDelivr、フォントは Google Fonts、地図は OpenStreetMap の Overpass から取得する。スキルを呼ぶと Stop hook が入り、2.5 のキット手順で検査を有効にしたビルドでは、検査が通るまで応答の終了を止めることがある（回数に上限あり）。スクリプトの実行に Node 22 以上と Chrome / Edge / Chromium が必要",
       "homepage": "https://github.com/Leonxlnx/taste-skill",
       "license": "MIT",
       "category": "design"
@@ -113,13 +113,13 @@
         "url": "https://github.com/pbakaus/impeccable.git",
         "path": "plugin/skills",
         "ref": "main",
-        "sha": "b49177d32788f2dc585c42831d845dacf1ebed2c"
+        "sha": "e27f603ee6259fd7a7bc1429b9006a1bb3f16bca"
       },
       "strict": false,
       "skills": [
         "./impeccable"
       ],
-      "description": "UI の設計・講評・監査・磨き込みを 24 のコマンド（shape / critique / audit / polish / animate など）で行うスキル。上流の hook とサブエージェントは除外。初回実行時に検出エンジンのバイナリを GitHub Releases から ~/.impeccable/bin/ に取得する（チェックサム検証あり）。新しいデザインを始めるときに impeccable.style のカタログを取得し、表示と選択を匿名で記録する（記録は環境変数 DO_NOT_TRACK=1 で止まる）",
+      "description": "UI の設計・講評・監査・磨き込みを 24 のコマンド（shape / critique / audit / polish / animate など）で行うスキル。上流の hook とサブエージェントは除外。初回実行時に検出エンジンのバイナリを GitHub Releases から ~/.impeccable/bin/ に取得する（チェックサム検証あり）。新しいデザインを始めるときに impeccable.style のカタログを取得する。表示と選択の匿名の記録は、初回の質問で許可したときだけ送信される（環境変数 DO_NOT_TRACK=1 で質問も記録も止まる）",
       "homepage": "https://github.com/pbakaus/impeccable",
       "license": "Apache-2.0",
       "category": "design"
@@ -131,7 +131,7 @@
         "url": "https://github.com/pbakaus/impeccable.git",
         "path": "plugin",
         "ref": "main",
-        "sha": "b49177d32788f2dc585c42831d845dacf1ebed2c"
+        "sha": "e27f603ee6259fd7a7bc1429b9006a1bb3f16bca"
       },
       "description": "【任意】impeccable の上流プラグイン一式（スキル・サブエージェント 5 つ・検出 hook）。スキルは impeccable と同じ名前空間なので、バンドルと併用しても二重にならない。UI ファイルの Edit / Write のたびと応答の終了時に、モデルの承認を経ずに検出器が走る。サブエージェントのうち 3 つは MCP を含むすべてのツールを使える。バンドルには含まれない",
       "homepage": "https://github.com/pbakaus/impeccable",
@@ -145,7 +145,7 @@
         "url": "https://github.com/emilkowalski/skills.git",
         "path": "skills/emil-design-eng",
         "ref": "main",
-        "sha": "64eb3deb9a5fbfa041faf783e0bc3fd635872e9c"
+        "sha": "82d613b20ae1ef6e8c1951232d8f8edabf784f95"
       },
       "description": "Emil Kowalski の UI の磨き込み・コンポーネント設計・アニメーション判断の考え方をまとめたスキル",
       "homepage": "https://github.com/emilkowalski/skills/tree/main/skills/emil-design-eng",
