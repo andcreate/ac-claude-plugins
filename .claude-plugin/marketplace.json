@@ -113,7 +113,7 @@
         "url": "https://github.com/pbakaus/impeccable.git",
         "path": "plugin/skills",
         "ref": "main",
-        "sha": "e27f603ee6259fd7a7bc1429b9006a1bb3f16bca"
+        "sha": "23bc80791c07cc1d34a3d7cac98b511fd7fa974b"
       },
       "strict": false,
       "skills": [
@@ -131,7 +131,7 @@
         "url": "https://github.com/pbakaus/impeccable.git",
         "path": "plugin",
         "ref": "main",
-        "sha": "e27f603ee6259fd7a7bc1429b9006a1bb3f16bca"
+        "sha": "23bc80791c07cc1d34a3d7cac98b511fd7fa974b"
       },
       "description": "【任意】impeccable の上流プラグイン一式（スキル・サブエージェント 5 つ・検出 hook）。スキルは impeccable と同じ名前空間なので、バンドルと併用しても二重にならない。UI ファイルの Edit / Write のたびと応答の終了時に、モデルの承認を経ずに検出器が走る。サブエージェントのうち 3 つは MCP を含むすべてのツールを使える。バンドルには含まれない",
       "homepage": "https://github.com/pbakaus/impeccable",
