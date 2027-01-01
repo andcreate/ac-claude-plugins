@@ -145,7 +145,7 @@
         "url": "https://github.com/emilkowalski/skills.git",
         "path": "skills",
         "ref": "main",
-        "sha": "82d613b20ae1ef6e8c1951232d8f8edabf784f95"
+        "sha": "f5ea3bc7340940483154e298c5c30905bad43b94"
       },
       "strict": false,
       "skills": ["./emil-design-eng", "./ui-research"],
